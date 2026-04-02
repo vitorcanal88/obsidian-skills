@@ -154,3 +154,8 @@ Notion callouts can map to [Obsidian callouts](https://help.obsidian.md/callouts
 | 403         | Integration not connected to page    | Share page with integration     |
 | 404         | Page not found                       | Verify page ID                  |
 | 429         | Rate limited                         | Wait and retry with backoff     |
+
+## References
+
+- [BLOCK_TYPES.md](references/BLOCK_TYPES.md) — Complete catalog of Notion block types with API structure and Markdown mapping
+- [EXAMPLES.md](references/EXAMPLES.md) — End-to-end examples: importing pages, querying databases, pagination, nested blocks, and image handling
